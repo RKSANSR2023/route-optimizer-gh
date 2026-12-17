@@ -21,3 +21,4 @@ Starter repository for the lab **Rebuild the CI Workflow in GitHub Actions with 
 2. Name it `route-optimizer-gh` and set visibility to **Public**.
 3. Clone your new repository and open it in VS Code.
 4. Follow the lab instructions, starting with Activity 1.
+
