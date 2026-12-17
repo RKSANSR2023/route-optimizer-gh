@@ -1,4 +1,3 @@
-import os
 """Route optimizer service for delivery planning.
 
 Orders delivery stops with a nearest-neighbor heuristic. All data is
